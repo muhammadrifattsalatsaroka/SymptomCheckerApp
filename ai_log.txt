@@ -1,0 +1,24 @@
+==== [2026-12-03 09:43:20] ====
+PROMPT: You are a helpful health companion assistant. Provide concise: | 1) Possible non-emergency explanations | 2) Urgency level (Self-care / Monitor at home vs. See a campus clinic doctor soon) | 3) Practical care & warning signs. | Current Symptoms: Persistent dry cough, sore throat, and mild fever for 2 days | Severity (1-10): 5 | Temperature: 37.0 C | Past Context: | No prior symptom logs found for Patient ID: 12
+RESPONSE: ### 1. Possible Non-Emergency Explanations
+* **Common Cold (Viral Upper Respiratory Infection):** Often starts with a sore throat and progresses to a mild fever and dry cough.
+* **Mild Pharyngitis or Laryngitis:** Viral inflammation of the throat and vocal cords, causing irritation and a persistent dry cough.
+* **Seasonal Allergies or Environmental Irritants:** Can cause throat irritation and a dry cough, sometimes accompanied by a low-grade or perceived fever due to inflammation.
+
+### 2. Urgency Level
+* **Self-Care / Monitor at Home** (Unless symptoms worsen or persist beyond a week).
+
+### 3. Practical Care & Warning Signs
+* **Practical Care:**
+  * Stay hydrated with warm liquids (tea with honey, broth) to soothe the throat.
+  * Rest your voice and get plenty of sleep.
+  * Use throat lozenges or salt-water gargles to ease discomfort.
+  * Consider over-the-counter pain relievers or fever reducers (like ibuprofen or acetaminophen) if needed.
+* **Warning Signs (Seek Medical Attention If):**
+  * Difficulty breathing, shortness of breath, or wheezing.
+  * Persistent high fever (above 39°C / 102.2°F) or fever lasting more than 3-4 days.
+  * Severe throat pain that makes swallowing saliva impossible.
+  * Coughing up blood or rust-colored sputum.
+
+[Disclaimer: Preliminary informational guidance only. This does not replace a licensed doctor's diagnosis.]
+

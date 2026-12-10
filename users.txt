@@ -1,0 +1,3 @@
+DOCTOR|DOC101|Dr. Maya Lin|doc123|General Campus Clinic|LIC-8841
+PATIENT|PAT101|Alex Rivera|pat123|21|Penicillin
+PATIENT|12|Rifat|R1234|20|None
